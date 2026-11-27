@@ -105,6 +105,10 @@ namespace TheWarRoomAPI
                 {
                     DbSeeder.Seed(context, demoPassword, TimeProvider.System);
                 }
+
+                // The marker's sign-in on the demo team follows the Seed:ProfessorPassword setting (see ProfessorAccount)
+                var passwordHasher = scope.ServiceProvider.GetRequiredService<IPasswordHasher<User>>();
+                ProfessorAccount.Apply(context, passwordHasher, app.Configuration["Seed:ProfessorPassword"], TimeProvider.System);
             }
 
             // Configure the HTTP request pipeline.

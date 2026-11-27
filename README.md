@@ -220,6 +220,11 @@ Every demo account has the same password: the `Seed:DemoPassword` value in `TheW
 | Player | `jordan.lee@lakeshorelions.example` | A first sign-in with a temporary password |
 | Other team | `coach.whitfield@northgateknights.example` | A separate workspace with none of the Lions' data |
 
+For marking there is one more sign-in: the user name `Professor`, typed in the same box as an email address.
+It is a second head coach on the Lakeshore Lions, so every page can be opened. Its password is the
+`Seed:ProfessorPassword` value in `TheWarRoomAPI/appsettings.json`. The account follows that setting each time the API
+starts: it exists while the setting has a value, and it is switched off when the value is taken away.
+
 The other accounts follow the pattern `firstname.lastname@lakeshorelions.example`, with the names on the Roster and Coaching staff pages.
 
 ## Business rules
