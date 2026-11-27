@@ -2,6 +2,7 @@ using System.ComponentModel.DataAnnotations;
 
 namespace TheWarRoomApp.Models
 {
+    // What a coach sends to add or change an event on the schedule
     public class SaveScheduledEventDto
     {
         [Display(Name = "Type")]

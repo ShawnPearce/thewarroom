@@ -4,6 +4,7 @@ using TheWarRoomAPI.Services;
 
 namespace TheWarRoomAPI.Controllers
 {
+    // Attendance at scheduled events: the sheet coaches fill in, a player's own records, and the counts per player
     [Route("api/[controller]")]
     [ApiController]
     public class AttendanceController : WarRoomControllerBase

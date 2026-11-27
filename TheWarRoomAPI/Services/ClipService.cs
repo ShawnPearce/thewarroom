@@ -6,6 +6,8 @@ using TheWarRoomAPI.Models;
 
 namespace TheWarRoomAPI.Services
 {
+    // Saves the plays coaches mark in a video, with their tags and drawings. A play must lie inside its video,
+    // its tag must fit the game the team plays, and a play that is used in a cutup cannot be deleted.
     public class ClipService : IClipService
     {
         private readonly AppDbContext _context;

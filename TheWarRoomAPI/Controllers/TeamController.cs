@@ -5,6 +5,7 @@ using TheWarRoomAPI.Services;
 
 namespace TheWarRoomAPI.Controllers
 {
+    // The team's own settings, and registering a new team with its head coach
     [Route("api/[controller]")]
     [ApiController]
     public class TeamController : WarRoomControllerBase

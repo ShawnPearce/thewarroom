@@ -2,6 +2,7 @@ using System.ComponentModel.DataAnnotations;
 
 namespace TheWarRoomApp.Models
 {
+    // What a coach sends to mark a play in a video, or to change one
     public class SaveClipDto
     {
         // Used when the clip is created; a clip stays in its video afterwards
@@ -19,19 +20,5 @@ namespace TheWarRoomApp.Models
 
         // Leave empty for a play that is not tagged
         public SavePlayTagDto? Tag { get; set; }
-    }
-
-    public class SavePlayTagDto
-    {
-        public PlayType PlayType { get; set; }
-
-        [Range(1, 4, ErrorMessage = "The down must be between 1 and 4.")]
-        public int Down { get; set; }
-
-        [Range(1, 99, ErrorMessage = "The distance must be between 1 and 99 yards.")]
-        public int Distance { get; set; }
-
-        // The team on offence: one of the two teams in the game
-        public int OffenceTeamId { get; set; }
     }
 }

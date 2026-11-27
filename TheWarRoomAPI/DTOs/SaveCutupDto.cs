@@ -2,6 +2,7 @@ using System.ComponentModel.DataAnnotations;
 
 namespace TheWarRoomAPI.DTOs
 {
+    // What a coach sends to create a cutup, or to change its name, description and week
     public class SaveCutupDto
     {
         [Required(ErrorMessage = "Name is required.")]

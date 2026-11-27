@@ -5,6 +5,8 @@ using TheWarRoomAPI.Models;
 
 namespace TheWarRoomAPI.Services
 {
+    // Loads the tagged plays of the chosen games and counts the runs and passes by down and distance.
+    // The arithmetic itself is in TendencyCalculator.
     public class TendencyService : ITendencyService
     {
         private readonly AppDbContext _context;

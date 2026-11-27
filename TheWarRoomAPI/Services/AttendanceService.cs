@@ -5,6 +5,8 @@ using TheWarRoomAPI.Models;
 
 namespace TheWarRoomAPI.Services
 {
+    // Reads and saves attendance. Recording needs tracking switched on for the team, a coach whose
+    // attendance permission is on, and an event that is today or in the past.
     public class AttendanceService : IAttendanceService
     {
         private readonly AppDbContext _context;

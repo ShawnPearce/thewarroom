@@ -4,6 +4,7 @@ using TheWarRoomAPI.Services;
 
 namespace TheWarRoomAPI.Controllers
 {
+    // The plays cut out of a game's video: listing them with filters, marking and tagging a play, and drawing on it
     [Route("api/[controller]")]
     [ApiController]
     public class ClipController : WarRoomControllerBase

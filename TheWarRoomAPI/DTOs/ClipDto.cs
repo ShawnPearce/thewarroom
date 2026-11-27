@@ -1,5 +1,3 @@
-using TheWarRoomAPI.Models;
-
 namespace TheWarRoomAPI.DTOs
 {
     // One play cut out of a video. Times are milliseconds from the start of the video.
@@ -27,14 +25,5 @@ namespace TheWarRoomAPI.DTOs
 
         // How many cutups use this clip. A clip that is used cannot be deleted.
         public int CutupCount { get; set; }
-    }
-
-    public class PlayTagDto
-    {
-        public PlayType PlayType { get; set; }
-        public int Down { get; set; }
-        public int Distance { get; set; }
-        public int OffenceTeamId { get; set; }
-        public string OffenceTeamName { get; set; } = string.Empty;
     }
 }

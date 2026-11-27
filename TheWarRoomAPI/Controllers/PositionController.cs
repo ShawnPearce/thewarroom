@@ -4,6 +4,7 @@ using TheWarRoomAPI.Services;
 
 namespace TheWarRoomAPI.Controllers
 {
+    // The positions inside a position group, such as QB or LT
     [Route("api/[controller]")]
     [ApiController]
     public class PositionController : WarRoomControllerBase

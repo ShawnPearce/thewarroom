@@ -5,6 +5,8 @@ using TheWarRoomAPI.Models;
 
 namespace TheWarRoomAPI.Services
 {
+    // Position groups, their positions, and the coaches and players assigned to them. Group names and position
+    // codes stay unique, and a group or position that is still in use cannot be deleted.
     public class PositionGroupService : IPositionGroupService
     {
         private readonly AppDbContext _context;

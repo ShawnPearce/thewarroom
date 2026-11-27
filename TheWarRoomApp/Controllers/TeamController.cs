@@ -8,6 +8,7 @@ using TheWarRoomApp.Models;
 
 namespace TheWarRoomApp.Controllers
 {
+    // The team settings page, for the head coach
     public class TeamController : WarRoomController
     {
         private readonly HttpClient _client;

@@ -4,6 +4,7 @@ using TheWarRoomAPI.Services;
 
 namespace TheWarRoomAPI.Controllers
 {
+    // Takes the reports a film or playbook page sends about a player's active viewing time
     [Route("api/[controller]")]
     [ApiController]
     public class ViewingSessionController : WarRoomControllerBase

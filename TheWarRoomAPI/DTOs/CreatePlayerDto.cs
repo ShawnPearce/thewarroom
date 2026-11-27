@@ -2,6 +2,7 @@ using System.ComponentModel.DataAnnotations;
 
 namespace TheWarRoomAPI.DTOs
 {
+    // What the head coach sends to add a player to the roster
     public class CreatePlayerDto
     {
         [Required(ErrorMessage = "First name is required.")]
@@ -14,7 +15,7 @@ namespace TheWarRoomAPI.DTOs
 
         [Required(ErrorMessage = "Email is required.")]
         [EmailAddress(ErrorMessage = "Enter a valid email address.")]
-        [StringLength(256)]
+        [StringLength(256, ErrorMessage = "Email can't exceed 256 characters.")]
         public string Email { get; set; } = string.Empty;
 
         [Range(0, 99, ErrorMessage = "Jersey number must be between 0 and 99.")]

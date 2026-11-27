@@ -5,6 +5,7 @@ using TheWarRoomAPI.Services;
 
 namespace TheWarRoomAPI.Controllers
 {
+    // The team's schedule: practices, games and meetings
     [Route("api/[controller]")]
     [ApiController]
     public class ScheduledEventController : WarRoomControllerBase

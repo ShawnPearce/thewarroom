@@ -2,6 +2,7 @@ using System.ComponentModel.DataAnnotations;
 
 namespace TheWarRoomAPI.DTOs
 {
+    // What a coach sends to add or change a game on film
     public class SaveGameDto
     {
         public DateOnly GameDate { get; set; }

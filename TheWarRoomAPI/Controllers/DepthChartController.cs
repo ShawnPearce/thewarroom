@@ -4,6 +4,7 @@ using TheWarRoomAPI.Services;
 
 namespace TheWarRoomAPI.Controllers
 {
+    // The weekly depth chart: its weeks, the chart of one week, and the order of players at each position
     [Route("api/[controller]")]
     [ApiController]
     public class DepthChartController : WarRoomControllerBase

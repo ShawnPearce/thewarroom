@@ -6,6 +6,8 @@ using TheWarRoomAPI.Models;
 
 namespace TheWarRoomAPI.Services
 {
+    // Reads and manages accounts: adding coaches with a temporary password, roles, permissions, deactivating
+    // and resetting passwords. Only the head coach manages accounts, and a team always keeps its head coach.
     public class UserService : IUserService
     {
         private readonly AppDbContext _context;

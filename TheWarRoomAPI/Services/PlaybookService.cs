@@ -6,6 +6,8 @@ using TheWarRoomAPI.Models;
 
 namespace TheWarRoomAPI.Services
 {
+    // Reads the approved playbooks and takes changes to formations and plays. A change from a coach who may
+    // publish goes live at once; any other becomes a request for the head coach (see PlaybookChangeApplier).
     public class PlaybookService : IPlaybookService
     {
         private readonly AppDbContext _context;

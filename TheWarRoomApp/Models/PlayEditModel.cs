@@ -10,10 +10,10 @@ namespace TheWarRoomApp.Models
         public int Id { get; set; }
         public int VideoId { get; set; }
 
-        [Range(0, int.MaxValue)]
+        [Range(0, int.MaxValue, ErrorMessage = "The start cannot be before the beginning of the video.")]
         public int StartMs { get; set; }
 
-        [Range(0, int.MaxValue)]
+        [Range(0, int.MaxValue, ErrorMessage = "The end cannot be before the beginning of the video.")]
         public int EndMs { get; set; }
 
         [StringLength(100, ErrorMessage = "The note can't exceed 100 characters.")]

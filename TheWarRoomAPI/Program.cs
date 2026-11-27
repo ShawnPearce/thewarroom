@@ -9,6 +9,7 @@ using TheWarRoomAPI.Services;
 
 namespace TheWarRoomAPI
 {
+    // Starts the API: registers the services, brings the database up to date, and maps the controllers
     public class Program
     {
         public static void Main(string[] args)

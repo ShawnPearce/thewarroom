@@ -2,7 +2,7 @@ using System.Net;
 using Microsoft.AspNetCore.Mvc;
 using TheWarRoomApp.Infrastructure;
 using TheWarRoomApp.Models;
-
+//add authentication for no previous dates only future dates
 namespace TheWarRoomApp.Controllers
 {
     // The team schedule and the attendance taken at its events

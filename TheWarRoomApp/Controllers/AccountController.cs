@@ -10,6 +10,8 @@ using TheWarRoomApp.Models;
 
 namespace TheWarRoomApp.Controllers
 {
+    // Registering a team, signing in and out, and changing a password.
+    // The API checks the password; signing in here creates the cookie that keeps the user signed in.
     public class AccountController : WarRoomController
     {
         private const string RegistrationIsOff = "New teams cannot be registered on this site. Ask your head coach for an account.";

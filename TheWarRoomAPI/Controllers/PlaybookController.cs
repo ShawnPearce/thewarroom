@@ -4,6 +4,8 @@ using TheWarRoomAPI.Services;
 
 namespace TheWarRoomAPI.Controllers
 {
+    // Reading playbooks: the ones the current user may read, and a playbook with its formations.
+    // Changes are made through FormationController and PlayController.
     [Route("api/[controller]")]
     [ApiController]
     public class PlaybookController : WarRoomControllerBase

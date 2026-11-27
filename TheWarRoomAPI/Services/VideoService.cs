@@ -6,6 +6,8 @@ using TheWarRoomAPI.Models;
 
 namespace TheWarRoomAPI.Services
 {
+    // Keeps the records of game videos and their files in film storage: starts an upload, checks the file
+    // that arrived with the video tools, hands out the file for playing, and deletes a video with its plays.
     public class VideoService : IVideoService
     {
         // A signed link to send a file to must be used within the hour; one to play from lasts a long film session

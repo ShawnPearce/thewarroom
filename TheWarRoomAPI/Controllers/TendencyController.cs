@@ -4,6 +4,7 @@ using TheWarRoomAPI.Services;
 
 namespace TheWarRoomAPI.Controllers
 {
+    // The run and pass tendency report, counted from the plays coaches have tagged
     [Route("api/[controller]")]
     [ApiController]
     public class TendencyController : WarRoomControllerBase

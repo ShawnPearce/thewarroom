@@ -3,6 +3,7 @@ using TheWarRoomAPI.Models;
 
 namespace TheWarRoomAPI.DTOs
 {
+    // What a coach sends to add or change an event on the schedule
     public class SaveScheduledEventDto
     {
         public EventType EventType { get; set; }

@@ -5,6 +5,8 @@ using TheWarRoomAPI.Services;
 
 namespace TheWarRoomAPI.Controllers
 {
+    // Playbook changes that need the head coach's decision: the list, one request with its before and after,
+    // and approving, rejecting, revising, withdrawing and sending again
     [Route("api/[controller]")]
     [ApiController]
     public class ApprovalRequestController : WarRoomControllerBase

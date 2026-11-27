@@ -21,13 +21,4 @@ namespace TheWarRoomApp.Models
         [Range(1, 600_000, ErrorMessage = "The active time must be between 1 millisecond and 10 minutes.")]
         public int ActiveMs { get; set; }
     }
-
-    // How much of a report was counted
-    public class StudyCreditDto
-    {
-        public int CreditedMs { get; set; }
-
-        // Everything counted on this page so far
-        public int PageTotalMs { get; set; }
-    }
 }

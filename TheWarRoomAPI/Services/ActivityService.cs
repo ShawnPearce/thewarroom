@@ -5,6 +5,8 @@ using TheWarRoomAPI.Models;
 
 namespace TheWarRoomAPI.Services
 {
+    // Works out the activity report from the login sessions and viewing sessions in the database.
+    // The head coach sees every player, another coach the players of their groups, a player only themselves.
     public class ActivityService : IActivityService
     {
         public const int MaxWeeks = 26;

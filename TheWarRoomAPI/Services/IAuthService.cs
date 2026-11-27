@@ -3,6 +3,7 @@ using TheWarRoomAPI.Models;
 
 namespace TheWarRoomAPI.Services
 {
+    // Signing in and out, changing a password, and working out which user a request is acting as
     public interface IAuthService
     {
         // Returns null when the email or password is wrong

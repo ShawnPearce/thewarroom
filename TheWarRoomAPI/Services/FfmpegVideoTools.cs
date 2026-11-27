@@ -247,6 +247,7 @@ namespace TheWarRoomAPI.Services
             return null;
         }
 
+        // What a run of ffmpeg or ffprobe gave back: its exit code and what it wrote
         private record ToolResult(int ExitCode, string Output, string Error);
 
         private static async Task<ToolResult> RunAsync(string program, IEnumerable<string> arguments, TimeSpan timeout, CancellationToken cancellationToken)

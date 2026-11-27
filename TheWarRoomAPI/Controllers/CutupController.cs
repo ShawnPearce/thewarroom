@@ -4,6 +4,7 @@ using TheWarRoomAPI.Services;
 
 namespace TheWarRoomAPI.Controllers
 {
+    // Cutups (edited film): building one from plays, making it into a video, playing it, and sharing it with players
     [Route("api/[controller]")]
     [ApiController]
     public class CutupController : WarRoomControllerBase

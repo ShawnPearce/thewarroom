@@ -2,6 +2,7 @@ using System.ComponentModel.DataAnnotations;
 
 namespace TheWarRoomApp.Models
 {
+    // What a coach sends to add or change a position
     public class SavePositionDto
     {
         // Used when the position is created; a position stays in its group afterwards

@@ -2,6 +2,7 @@ using System.ComponentModel.DataAnnotations;
 
 namespace TheWarRoomApp.Models
 {
+    // What the head coach sends to add a coach to the staff
     public class CreateCoachDto
     {
         [Required(ErrorMessage = "First name is required.")]
@@ -16,7 +17,7 @@ namespace TheWarRoomApp.Models
 
         [Required(ErrorMessage = "Email is required.")]
         [EmailAddress(ErrorMessage = "Enter a valid email address.")]
-        [StringLength(256)]
+        [StringLength(256, ErrorMessage = "Email can't exceed 256 characters.")]
         public string Email { get; set; } = string.Empty;
 
         // Coordinator or PositionCoach

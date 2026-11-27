@@ -2,6 +2,7 @@ using System.ComponentModel.DataAnnotations;
 
 namespace TheWarRoomApp.Models
 {
+    // The email and password sent to sign in
     public class LoginDto
     {
         [Required(ErrorMessage = "Email is required.")]

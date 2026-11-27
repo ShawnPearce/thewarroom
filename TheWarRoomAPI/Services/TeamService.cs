@@ -8,6 +8,8 @@ using TheWarRoomAPI.Models;
 
 namespace TheWarRoomAPI.Services
 {
+    // Registers a new team with its head coach and its standard groups, positions and playbooks,
+    // and reads and changes the team's settings: its name, attendance tracking and the game it plays.
     public class TeamService : ITeamService
     {
         private readonly AppDbContext _context;

@@ -4,6 +4,7 @@ using TheWarRoomAPI.Services;
 
 namespace TheWarRoomAPI.Controllers
 {
+    // Tells the film pages whether this server can take video, and where it keeps it
     [Route("api/[controller]")]
     [ApiController]
     public class FilmSetupController : WarRoomControllerBase

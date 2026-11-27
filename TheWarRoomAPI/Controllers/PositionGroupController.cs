@@ -4,6 +4,7 @@ using TheWarRoomAPI.Services;
 
 namespace TheWarRoomAPI.Controllers
 {
+    // Position groups, and which coaches and players belong to each group
     [Route("api/[controller]")]
     [ApiController]
     public class PositionGroupController : WarRoomControllerBase

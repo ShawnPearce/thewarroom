@@ -4,6 +4,7 @@ using TheWarRoomAPI.Services;
 
 namespace TheWarRoomAPI.Controllers
 {
+    // The study-time report: the team's players for a week, one player week by week, and a player's own activity
     [Route("api/[controller]")]
     [ApiController]
     public class ActivityController : WarRoomControllerBase

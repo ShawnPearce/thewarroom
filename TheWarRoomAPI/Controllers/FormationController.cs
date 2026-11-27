@@ -4,6 +4,8 @@ using TheWarRoomAPI.Services;
 
 namespace TheWarRoomAPI.Controllers
 {
+    // The formations of a playbook. Adding, changing or deleting one either goes live or waits for approval:
+    // the service decides which, and the answer is 200 OK or 202 Accepted.
     [Route("api/[controller]")]
     [ApiController]
     public class FormationController : WarRoomControllerBase

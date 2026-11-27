@@ -4,6 +4,7 @@ using TheWarRoomAPI.Services;
 
 namespace TheWarRoomAPI.Controllers
 {
+    // The games the team has film of: the list, a game with its videos, and adding, changing and deleting a game
     [Route("api/[controller]")]
     [ApiController]
     public class GameController : WarRoomControllerBase

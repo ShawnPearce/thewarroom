@@ -6,6 +6,8 @@ using TheWarRoomAPI.Models;
 
 namespace TheWarRoomAPI.Services
 {
+    // The database work and the rules for playbook change requests: only a request that is still waiting
+    // can be decided, revised or withdrawn, and a rejected change can be revised and sent again once.
     public class ApprovalService : IApprovalService
     {
         private readonly AppDbContext _context;

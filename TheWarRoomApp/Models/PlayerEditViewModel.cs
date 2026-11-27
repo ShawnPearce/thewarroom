@@ -19,7 +19,7 @@ namespace TheWarRoomApp.Models
         public string LastName { get; set; } = string.Empty;
 
         [EmailAddress(ErrorMessage = "Enter a valid email address.")]
-        [StringLength(256)]
+        [StringLength(256, ErrorMessage = "Email can't exceed 256 characters.")]
         public string? Email { get; set; }
 
         [Range(0, 99, ErrorMessage = "Jersey number must be between 0 and 99.")]

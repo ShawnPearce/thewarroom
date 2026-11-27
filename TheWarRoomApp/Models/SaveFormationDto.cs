@@ -2,6 +2,7 @@ using System.ComponentModel.DataAnnotations;
 
 namespace TheWarRoomApp.Models
 {
+    // What a coach sends to add or change a formation
     public class SaveFormationDto
     {
         // Used when the formation is created; a formation stays in its playbook afterwards

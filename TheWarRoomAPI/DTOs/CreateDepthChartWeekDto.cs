@@ -2,6 +2,7 @@ using System.ComponentModel.DataAnnotations;
 
 namespace TheWarRoomAPI.DTOs
 {
+    // What a coach sends to start a new week's depth chart, empty or as a copy of another week
     public class CreateDepthChartWeekDto
     {
         // Any day of the week; the server stores the Monday of that week

@@ -6,6 +6,8 @@ using TheWarRoomAPI.Models;
 
 namespace TheWarRoomAPI.Services
 {
+    // Checks the email and password, opens and ends login sessions, and loads the current user for every request.
+    // A session ends by signing out or after 30 minutes without a request.
     public class AuthService : IAuthService
     {
         // A sign-in that has seen no request for this long is over

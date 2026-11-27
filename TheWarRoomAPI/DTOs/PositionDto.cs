@@ -2,6 +2,7 @@ using TheWarRoomAPI.Models;
 
 namespace TheWarRoomAPI.DTOs
 {
+    // One position of a position group, such as QB or LT
     public class PositionDto
     {
         public int Id { get; set; }

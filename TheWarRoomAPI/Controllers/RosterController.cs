@@ -4,6 +4,7 @@ using TheWarRoomAPI.Services;
 
 namespace TheWarRoomAPI.Controllers
 {
+    // The players of the team: the roster, adding and changing a player, and a player's coaches
     [Route("api/[controller]")]
     [ApiController]
     public class RosterController : WarRoomControllerBase

@@ -6,6 +6,7 @@ using TheWarRoomApp.Models;
 
 namespace TheWarRoomApp.Controllers
 {
+    // The landing page, the dashboard a signed-in user starts on, the guide, and the privacy and error pages
     public class HomeController : WarRoomController
     {
         private readonly HttpClient _client;

@@ -5,6 +5,8 @@ using TheWarRoomAPI.Models;
 
 namespace TheWarRoomAPI.Services
 {
+    // Records the viewing time that film and playbook pages report for a player. Time is counted only for
+    // something the player may open, and never faster than the clock runs.
     public class StudyTimeService : IStudyTimeService
     {
         // One report can add a minute at most. Pages report every 15 seconds, so an honest page never comes close.

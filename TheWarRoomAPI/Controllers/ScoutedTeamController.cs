@@ -4,6 +4,7 @@ using TheWarRoomAPI.Services;
 
 namespace TheWarRoomAPI.Controllers
 {
+    // The teams that appear on film: the team itself and the opponents it scouts
     [Route("api/[controller]")]
     [ApiController]
     public class ScoutedTeamController : WarRoomControllerBase

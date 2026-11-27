@@ -6,6 +6,8 @@ using TheWarRoomAPI.Models;
 
 namespace TheWarRoomAPI.Services
 {
+    // Reads the roster and adds or changes players. Only the head coach adds a player, who gets an account with
+    // a temporary password; the head coach or the coordinator of one of the player's units may change the details.
     public class RosterService : IRosterService
     {
         private readonly AppDbContext _context;

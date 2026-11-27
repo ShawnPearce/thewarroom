@@ -6,6 +6,7 @@ using TheWarRoomApp.Infrastructure;
 
 namespace TheWarRoomApp
 {
+    // Starts the website: sign-in with a cookie, the two clients that call the API, and the routing of the pages
     public class Program
     {
         public static void Main(string[] args)

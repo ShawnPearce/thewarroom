@@ -5,6 +5,8 @@ using TheWarRoomAPI.Models;
 
 namespace TheWarRoomAPI.Services
 {
+    // Builds cutups from chosen plays, puts them in the queue to be made into a video, and shares them.
+    // A coach sees every cutup of the team; a player only what was shared with them, their groups or the team.
     public class CutupService : ICutupService
     {
         // A cutup is one video in the end, so it is kept to a length that can be made and watched

@@ -23,10 +23,4 @@ namespace TheWarRoomAPI.DTOs
         // How many downs the team's game has: four in American football, three in Canadian football
         public int Downs { get; set; }
     }
-
-    // A game with its videos
-    public class GameDetailDto : GameDto
-    {
-        public List<VideoDto> Videos { get; set; } = new List<VideoDto>();
-    }
 }

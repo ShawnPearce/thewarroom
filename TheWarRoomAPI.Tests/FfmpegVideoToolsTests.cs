@@ -5,18 +5,6 @@ using TheWarRoomAPI.Services;
 
 namespace TheWarRoomAPI.Tests
 {
-    // A test that runs the real ffmpeg programs. It is skipped on a computer where they are not installed.
-    public sealed class FfmpegFactAttribute : FactAttribute
-    {
-        public FfmpegFactAttribute()
-        {
-            if (FfmpegVideoToolsTests.NewTools().Problem != null)
-            {
-                Skip = "ffmpeg is not installed on this computer.";
-            }
-        }
-    }
-
     // Reading, cutting and joining real video files with ffmpeg and ffprobe.
     // The videos are test pictures that ffmpeg makes itself, a few seconds long.
     //

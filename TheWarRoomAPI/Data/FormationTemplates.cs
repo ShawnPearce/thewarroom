@@ -10,6 +10,7 @@ namespace TheWarRoomAPI.Data
     // A team's copies can be changed, removed, or saved under a new name afterwards.
     public static class FormationTemplates
     {
+        // One base formation: the unit it belongs to, its name and its drawing
         public class Template
         {
             public TeamUnit Unit { get; set; }

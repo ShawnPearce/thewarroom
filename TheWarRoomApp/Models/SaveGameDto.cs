@@ -2,6 +2,7 @@ using System.ComponentModel.DataAnnotations;
 
 namespace TheWarRoomApp.Models
 {
+    // What a coach sends to add or change a game on film
     public class SaveGameDto
     {
         [Display(Name = "Date")]

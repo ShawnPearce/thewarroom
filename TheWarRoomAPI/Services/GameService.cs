@@ -5,6 +5,8 @@ using TheWarRoomAPI.Models;
 
 namespace TheWarRoomAPI.Services
 {
+    // Reads and saves the games on film. A game is between two different teams from the team's film,
+    // and it can be deleted only when it has no video.
     public class GameService : IGameService
     {
         private readonly AppDbContext _context;

@@ -2,6 +2,7 @@ using TheWarRoomAPI.Models;
 
 namespace TheWarRoomAPI.DTOs
 {
+    // One practice, game or meeting on the team's schedule
     public class ScheduledEventDto
     {
         public int Id { get; set; }

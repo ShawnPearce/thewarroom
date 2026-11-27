@@ -2,6 +2,7 @@ using TheWarRoomAPI.Models;
 
 namespace TheWarRoomAPI.DTOs
 {
+    // The team and its settings
     public class TeamDto
     {
         public int Id { get; set; }

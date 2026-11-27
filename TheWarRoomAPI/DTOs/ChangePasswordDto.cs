@@ -2,6 +2,7 @@ using System.ComponentModel.DataAnnotations;
 
 namespace TheWarRoomAPI.DTOs
 {
+    // The body sent to POST api/Auth/change-password
     public class ChangePasswordDto
     {
         [Required(ErrorMessage = "Current password is required.")]

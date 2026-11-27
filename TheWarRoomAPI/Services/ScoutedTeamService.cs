@@ -5,6 +5,8 @@ using TheWarRoomAPI.Models;
 
 namespace TheWarRoomAPI.Services
 {
+    // Reads and saves the teams on film. Names are unique, the team's own entry always carries the team's name,
+    // and a team that played in a game on film cannot be removed.
     public class ScoutedTeamService : IScoutedTeamService
     {
         private readonly AppDbContext _context;

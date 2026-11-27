@@ -4,6 +4,7 @@ using TheWarRoomAPI.Services;
 
 namespace TheWarRoomAPI.Controllers
 {
+    // The videos of a game: uploading one in three steps (start, send the file, complete), playing it, and deleting it
     [Route("api/[controller]")]
     [ApiController]
     public class VideoController : WarRoomControllerBase

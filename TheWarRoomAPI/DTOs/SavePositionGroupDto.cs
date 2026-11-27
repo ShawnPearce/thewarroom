@@ -3,6 +3,7 @@ using TheWarRoomAPI.Models;
 
 namespace TheWarRoomAPI.DTOs
 {
+    // What a coach sends to add or rename a position group
     public class SavePositionGroupDto
     {
         // Used when the group is created; a group's unit does not change afterwards

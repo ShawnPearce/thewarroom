@@ -6,6 +6,8 @@ using TheWarRoomAPI.Models;
 
 namespace TheWarRoomAPI.Services
 {
+    // Reads and changes the weekly depth charts: one chart per week, and a player placed at a position must be
+    // active and in that position's group. Coaches change only the groups in their scope.
     public class DepthChartService : IDepthChartService
     {
         private readonly AppDbContext _context;

@@ -3,6 +3,8 @@ using TheWarRoomAPI.Models;
 
 namespace TheWarRoomAPI.Data
 {
+    // The database as EF Core sees it: a DbSet for each entity, and the relationships, delete rules,
+    // unique indexes and column settings that the attributes on the entities cannot express
     public class AppDbContext : DbContext
     {
         //Constructor with options parameter

@@ -4,6 +4,7 @@ using TheWarRoomAPI.Services;
 
 namespace TheWarRoomAPI.Controllers
 {
+    // The coaching staff and their accounts: adding a coach, roles, permissions, deactivating, and resetting a password
     [Route("api/[controller]")]
     [ApiController]
     public class UserController : WarRoomControllerBase

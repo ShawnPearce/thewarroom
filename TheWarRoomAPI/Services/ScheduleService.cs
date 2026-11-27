@@ -5,6 +5,8 @@ using TheWarRoomAPI.Models;
 
 namespace TheWarRoomAPI.Services
 {
+    // Reads and changes the team's schedule. Only the head coach and coordinators may change it,
+    // and an event that has an end time must end after it starts.
     public class ScheduleService : IScheduleService
     {
         private readonly AppDbContext _context;

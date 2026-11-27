@@ -5,6 +5,7 @@ using TheWarRoomAPI.Services;
 
 namespace TheWarRoomAPI.Controllers
 {
+    // Signing in and out, changing a password, and reading who the signed-in user is
     [Route("api/[controller]")]
     [ApiController]
     public class AuthController : WarRoomControllerBase
